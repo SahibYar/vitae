@@ -1,13 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <meta charset="utf-8">
     <title>{{ site.title }}</title>
-    <meta name="description" content="{{ site.name }}'s Résumé">
-    <meta name="author" content="{{ site.name }} @{{ site.twitter }}">
+    <meta name="description" content="CV of Sahib Yar, Senior Software Engineer (Go, C++, Java) with 10+ years in trading systems, payments, ledgers and money movement, and distributed systems. Performance engineering: 40%+ throughput, 70% lower latency.">
+    <meta name="author" content="{{ site.name }}">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="https://sahibyar.github.io/vitae/">
+    <link rel="alternate" type="text/markdown" title="CV (Markdown)" href="https://sahibyar.github.io/vitae/cv.md">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Sahib Yar">
+    <meta property="og:title" content="Sahib Yar CV: Senior Software Engineer (Go, C++, Java)">
+    <meta property="og:description" content="10+ years building trading, payments, and data-privacy backends. Performance engineering and distributed systems.">
+    <meta property="og:url" content="https://sahibyar.github.io/vitae/">
+    <meta property="og:image" content="https://sahibyar.github.io/vitae/static/img/profile.png">
+    <meta property="profile:first_name" content="Sahib">
+    <meta property="profile:last_name" content="Yar">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@{{ site.twitter }}">
+    <meta name="twitter:title" content="Sahib Yar CV: Senior Software Engineer (Go, C++, Java)">
+    <meta name="twitter:description" content="10+ years building trading, payments, and data-privacy backends. Performance engineering and distributed systems.">
+    <meta name="twitter:image" content="https://sahibyar.github.io/vitae/static/img/profile.png">
+
+    {% include cv-schema.html %}
 
     <link rel="stylesheet" href="{{ site.baseurl }}static/css/base.css?v={{ site.time | date: "%s" }}">
     <link rel="stylesheet" href="{{ site.baseurl }}static/css/skeleton.css?v={{ site.time | date: "%s" }}">
@@ -30,13 +48,13 @@
         <a href="https://www.dropbox.com/scl/fi/o49y7qp6hpbagftrkxhaz/Sahib_Yar.pdf?rlkey=2nvgdt36m80jxq8iv0av6j3v5&amp;st=ngcdcchc&amp;dl=1" target="_blank" rel="noopener">
                     <img style="width: 100px;"
                          src="{{ site.baseurl }}static/img/download-pdf-button.png"
-                         alt="Download PDF"></a>
+                         alt="Download CV as PDF"></a>
 
     </div>
 
     <div class="container">
-        <header class="three columns">
-            <img src="{{ site.baseurl }}static/img/profile.png" class="me">
+        <header class="three columns" role="banner">
+            <img src="{{ site.baseurl }}static/img/profile.png" class="me" alt="Photo of {{ site.name }}" width="100" height="100">
             <h1>{{ site.name }}</h1>
             <p>
                 <a href="{{ site.tel_full }}">{{ site.tel }}</a>
@@ -53,6 +71,7 @@
             </p>
             <p>
                 <a href="{{ site.email_full }}">{{ site.email }}</a><br/>
+                <a href="{{ site.baseurl }}cv.md"><i class="fa fa-file-text-o"></i> CV as plain text</a><br/>
                 <a href="https://github.com/{{ site.github }}"><i class="fa fa-github"></i></a>&nbsp;
                 <a href="https://www.linkedin.com/in/{{ site.linkedin }}"><i class="fa fa-linkedin"></i></a>&nbsp;
                 <a href="https://stackoverflow.com/{{ site.stackoverflow }}"><i class="fa fa-stack-overflow"></i></a>&nbsp;
@@ -62,7 +81,9 @@
         </header>
         <div class="thirteen columns clearfix">
 
+            <main>
             {{ content }}
+            </main>
 
             <footer class="thirteen columns">
                 <p>© All rights reserved. Powered by <a href="http://jekyllrb.com/">Jekyll</a> and
@@ -71,17 +92,6 @@
         </div>
     </div>
 
-    <script>
-        (function (i, s, o, g, r, a, m) {
-            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
-                (i[r].q = i[r].q || []).push(arguments)
-            }, i[r].l = 1 * new Date(); a = s.createElement(o),
-                m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
-        })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
-
-        ga('create', '{{ site.google_analytics }}', 'auto');
-        ga('send', 'pageview');
-    </script>
 </body>
 
 </html>

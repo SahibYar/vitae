@@ -1,2 +1,6 @@
+# Crawlers read robots.txt from the domain root (https://sahibyar.github.io/robots.txt).
+# This copy mirrors it: everyone is welcome to read and cite this CV.
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://sahibyar.github.io/sitemap.xml

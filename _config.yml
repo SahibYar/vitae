@@ -7,14 +7,14 @@ paginate: 5
 gems: [jekyll-paginate]
 port: 4000
 safe: true
-url: http://sahibyar.github.io/vitae
+url: https://sahibyar.github.io/vitae
 author: Sahib Yar
 
 # edit this section with your information
 # biomadeira.github.io - all contents run on /vitae/
 # for a normal use at the base of the server change it to "/"
 baseurl: /vitae/
-title: Sahib Yar's Resume
+title: "Sahib Yar CV | Senior Software Engineer: Go, C++, Java | Payments, Trading & Distributed Systems"
 name: Sahib Yar
 email: sahibyaar@hotmail.com
 email_full: mailto:sahibyaar@hotmail.com
