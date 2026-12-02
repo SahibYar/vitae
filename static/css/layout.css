@@ -171,3 +171,16 @@ footer p {
     margin-bottom: 10px;
     font-size: 10pt;
 }
+
+/* WhatsApp button */
+a.whatsapp-btn {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 4px;
+    background-color: #128C4A;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+a.whatsapp-btn:hover, a.whatsapp-btn:focus { background-color: #0d6b38; color: #fff; }
+a.whatsapp-btn .fa { margin-right: 4px; }
