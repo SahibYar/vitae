@@ -178,9 +178,10 @@ a.whatsapp-btn {
     padding: 6px 14px;
     border-radius: 4px;
     background-color: #128C4A;
-    color: #fff;
+    color: #fff !important;
     font-weight: bold;
     text-decoration: none;
 }
-a.whatsapp-btn:hover, a.whatsapp-btn:focus { background-color: #0d6b38; color: #fff; }
+a.whatsapp-btn:link, a.whatsapp-btn:visited, a.whatsapp-btn:hover, a.whatsapp-btn:focus { color: #fff !important; text-decoration: none; }
+a.whatsapp-btn:hover, a.whatsapp-btn:focus { background-color: #0d6b38; }
 a.whatsapp-btn .fa { margin-right: 4px; }
